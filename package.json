@@ -1,0 +1,17 @@
+{
+  "name": "scrape-content-worker",
+  "version": "1.0.0",
+  "description": "Cloudflare Worker to scrape content using Mozilla Readability",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "dependencies": {
+    "happy-dom": "^9.0.0",
+    "readability": "^0.1.0"
+  },
+  "devDependencies": {
+    "wrangler": "^3.0.0"
+  }
+}
